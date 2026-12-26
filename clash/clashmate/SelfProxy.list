@@ -1,4 +1,4 @@
-#需要代理域名"
+# 自用代理域名列表（唯一数据源：修改此文件后由 GitHub Actions 自动同步至 Nikki 与 sing-box）
 payload:
   - '+.easylistdownloads.adblockplus.org'
   - '+.api.themoviedb.org'

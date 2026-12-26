@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "film.ohhhh.org",
+        "emby.9191001.xyz",
+        "play.charontv.com",
+        "flarex.starcat.eu.org"
+      ],
+      "domain_suffix": [
+        "odysseyplus.site",
+        "coemn.com",
+        "carryz.net",
+        "poloemby.xyz",
+        "emby.wtf",
+        "xmsl.org",
+        "catlinks.co.uk",
+        "embyplus.org",
+        "mius.uk",
+        "123456.al"
+      ]
+    }
+  ]
+}

@@ -1,10 +1,16 @@
+# 此文件由 scripts/build_rules.py 自动生成，请勿直接手工修改（请编辑 clash/clashmate/*.list）
+
 DOMAIN-SUFFIX,odysseyplus.site
-DOMAIN-SUFFIX,emby.wtf
-DOMAIN,cc.coemn.com
+DOMAIN-SUFFIX,coemn.com
 DOMAIN-SUFFIX,carryz.net
 DOMAIN-SUFFIX,poloemby.xyz
-DOMAIN-SUFFIX,pololine.ml
-DOMAIN-SUFFIX,loseremby.org
-DOMAIN-SUFFIX,cf.emby.ml
-DOMAIN-SUFFIX,cf.xmsl.org
-DOMAIN-SUFFIX,play.charontv.com
+DOMAIN-SUFFIX,emby.wtf
+DOMAIN-SUFFIX,xmsl.org
+DOMAIN,film.ohhhh.org
+DOMAIN-SUFFIX,catlinks.co.uk
+DOMAIN,emby.9191001.xyz
+DOMAIN-SUFFIX,embyplus.org
+DOMAIN,play.charontv.com
+DOMAIN-SUFFIX,mius.uk
+DOMAIN-SUFFIX,123456.al
+DOMAIN,flarex.starcat.eu.org

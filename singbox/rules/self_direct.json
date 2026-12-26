@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "herofsh.eu.org",
+        "dshfsh.eu.org",
+        "m-team.cc",
+        "seed.groueta.cc",
+        "hdchina.org",
+        "ptchdbits.co",
+        "chdbits.co",
+        "chdbits.xyz",
+        "rainbowisland.co",
+        "springsunday.net",
+        "totheglory.im",
+        "pterclub.com",
+        "pterclub.net",
+        "hdsky.me",
+        "ourbits.club",
+        "tracker.avgv.cc",
+        "hdhome.org",
+        "nicept.net",
+        "iptorrents.com",
+        "yingk.com",
+        "dicmusic.club",
+        "open.cd",
+        "tjupt.org",
+        "pt.btschool.club",
+        "nanyangpt.com",
+        "hares.top",
+        "et8.org",
+        "lemonhd.org",
+        "audiences.me",
+        "soulvoice.club",
+        "sharkpt.net",
+        "plex.tv",
+        "plex.com",
+        "softethernetwork.net",
+        "51zmt.top",
+        "scratch-network.net",
+        "cloudflare.com",
+        "eastsim.com",
+        "zerotier.com"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+# 自用 Emby 域名列表（唯一数据源：修改此文件后由 GitHub Actions 自动同步至 Nikki 与 sing-box）
 payload:
   - '+.odysseyplus.site'
   - '+.coemn.com'
@@ -13,4 +14,3 @@ payload:
   - '+.mius.uk'
   - '+.123456.al'
   - 'flarex.starcat.eu.org'
-  - 'film.ohhhh.org

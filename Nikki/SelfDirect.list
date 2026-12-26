@@ -1,13 +1,18 @@
+# 此文件由 scripts/build_rules.py 自动生成，请勿直接手工修改（请编辑 clash/clashmate/*.list）
+
 DOMAIN-SUFFIX,herofsh.eu.org
 DOMAIN-SUFFIX,dshfsh.eu.org
 DOMAIN-SUFFIX,m-team.cc
 DOMAIN-SUFFIX,seed.groueta.cc
 DOMAIN-SUFFIX,hdchina.org
 DOMAIN-SUFFIX,ptchdbits.co
+DOMAIN-SUFFIX,chdbits.co
+DOMAIN-SUFFIX,chdbits.xyz
 DOMAIN-SUFFIX,rainbowisland.co
 DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,pterclub.com
+DOMAIN-SUFFIX,pterclub.net
 DOMAIN-SUFFIX,hdsky.me
 DOMAIN-SUFFIX,ourbits.club
 DOMAIN-SUFFIX,tracker.avgv.cc
@@ -33,3 +38,4 @@ DOMAIN-SUFFIX,51zmt.top
 DOMAIN-SUFFIX,scratch-network.net
 DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,eastsim.com
+DOMAIN-SUFFIX,zerotier.com

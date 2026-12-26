@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "easylistdownloads.adblockplus.org",
+        "api.themoviedb.org",
+        "duyaoss.com",
+        "geocust.hbonow.com",
+        "dlercloud.com",
+        "thetvdb.com",
+        "opensubtitles.org",
+        "gitmemory.com",
+        "v2rayssr.com",
+        "t66y.com",
+        "bulianglin.com",
+        "v2ex.com",
+        "ipleak.net",
+        "jable.tv",
+        "javday.homes"
+      ]
+    }
+  ]
+}

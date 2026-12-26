@@ -1,7 +1,10 @@
-#自己使用的不需要代理的域名'
+# 自用直连域名列表（唯一数据源：修改此文件后由 GitHub Actions 自动同步至 Nikki 与 sing-box）
 payload:
-  - ‘+.herofsh.eu.org'
-  - ‘+.dshfsh.eu.org'
+  # 自建 / 个人域名
+  - '+.herofsh.eu.org'
+  - '+.dshfsh.eu.org'
+
+  # PT 站点
   - '+.m-team.cc'
   - '+.seed.groueta.cc'
   - '+.hdchina.org'
@@ -31,6 +34,8 @@ payload:
   - '+.audiences.me'
   - '+.soulvoice.club'
   - '+.sharkpt.net'
+
+  # 影音与网络工具
   - '+.plex.tv'
   - '+.plex.com'
   - '+.softethernetwork.net'

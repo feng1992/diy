@@ -1,0 +1,53 @@
+name: Build & Sync Rules
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "clash/clashmate/**"
+      - "Nikki/extra_proxy.list"
+      - "scripts/build_rules.py"
+      - ".github/workflows/build-rules.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install latest sing-box
+        run: |
+          TAG=$(curl -fsSL https://api.github.com/repos/SagerNet/sing-box/releases/latest | python3 -c "import sys, json; print(json.load(sys.stdin)['tag_name'])")
+          VER="${TAG#v}"
+          URL="https://github.com/SagerNet/sing-box/releases/download/${TAG}/sing-box-${VER}-linux-amd64.tar.gz"
+          echo "Downloading ${URL}"
+          curl -fsSL "$URL" -o /tmp/sing-box.tar.gz
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          sudo mv "/tmp/sing-box-${VER}-linux-amd64/sing-box" /usr/local/bin/sing-box
+          sing-box version
+
+      - name: Validate & build Nikki + sing-box rules (.json & .srs)
+        run: python3 scripts/build_rules.py --compile-srs
+
+      - name: Commit generated rule files if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Nikki/ singbox/rules/
+          if git diff --cached --quiet; then
+            echo "No rule changes to commit."
+          else
+            git commit -m "chore(rules): auto-sync Nikki & sing-box rules [skip ci]"
+            git push
+          fi
